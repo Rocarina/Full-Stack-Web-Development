@@ -1,0 +1,25 @@
+.footer {
+  background-color: #e6dfd0; /* soft sandy background to match intro */
+  color: #3c3c2d;            /* deep olive-brown text */
+  padding: 1.5rem 0;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 0.95rem;
+  border-top: 1px solid #dcd2c1;
+}
+
+.footer p {
+  margin: 0;
+  color: #5a534a; /* slightly muted text */
+}
+
+.footer a {
+  color: #d68c45;  /* terracotta tone to match navbar */
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+  color: #b96c2e; /* deeper terracotta for hover */
+}

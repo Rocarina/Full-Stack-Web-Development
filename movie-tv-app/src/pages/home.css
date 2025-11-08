@@ -1,0 +1,79 @@
+.home-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f8f6f0; /* soft beige cream */
+  text-align: center;
+}
+
+.intro {
+  margin-bottom: 3rem;
+  background-color: #e6dfd0; /* light muted sand */
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+}
+
+.intro h1 {
+  font-size: 2.5rem;
+  color: #3c3c2d; /* deep olive-brown */
+}
+
+.intro p {
+  font-size: 1.2rem;
+  color: #555545; /* muted gray-olive */
+  margin-top: 0.5rem;
+}
+
+h2 {
+  font-size: 2rem;
+  color: #523c2e; /* dark warm brown */
+  margin: 2rem 0 1rem;
+}
+
+.card-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.card {
+  background-color: #fffdf7; /* soft warm white */
+  border-radius: 16px;
+  overflow: hidden;
+  width: 250px;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+
+.card-info {
+  padding: 1rem;
+  text-align: left;
+}
+
+.card-info h3 {
+  font-size: 1.2rem;
+  color: #3b322d; /* dark earth brown */
+  margin-bottom: 0.5rem;
+}
+
+.card-info p {
+  font-size: 0.95rem;
+  color: #6c645d; /* soft muted brown */
+}

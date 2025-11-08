@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&display=swap');
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  margin: 0;
+  background: #fffaf5; /* Soft Cream */
+  color: #4b3832;       /* Deep Brown Gray */
+}
+
+/* Container spacing */
+.container {
+  padding: 30px 40px;
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(to right, #f4a261, #e29578); /* Dusty Rose to Terracotta */
+  color: white;
+  padding: 18px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.nav-links a {
+  color: white;
+  margin-left: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: opacity 0.3s ease;
+}
+
+.nav-links a:hover {
+  opacity: 0.8;
+}
+
+/* General page card */
+.page {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Contact form */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #e0c3af;
+  border-radius: 6px;
+  background: #fffdfb;
+  font-size: 15px;
+}
+
+.contact-form button {
+  padding: 12px 25px;
+  background: #e29578;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+  background: #d67d4a;
+}
+
+/* Product Grid Layout */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 30px;
+  margin-top: 20px;
+}
+
+/* Product Cards */
+.product-card {
+  background: #fff0e6;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+}
+
+.product-card img {
+  max-width: 120px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+/* Product Detail Image */
+.detail-img {
+  max-width: 220px;
+  display: block;
+  margin-bottom: 20px;
+  border-radius: 12px;
+}
+
+/* Category Buttons */
+.categories button {
+  margin: 6px;
+  padding: 10px 16px;
+  background: #fce8db;
+  border: 1px solid #f4a261;
+  color: #4b3832;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+.categories button:hover {
+  background: #f4a261;
+  color: white;
+}
+
+/* Back link */
+.back-link {
+  display: inline-block;
+  margin-top: 20px;
+  text-decoration: none;
+  color: #e76f51;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}

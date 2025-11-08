@@ -1,0 +1,55 @@
+.tvshows-page {
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.tvshows-page h2 {
+  font-size: 2rem;
+  color: #312e81;
+  margin-bottom: 2rem;
+}
+
+.tvshow-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 2rem;
+  justify-items: center;
+}
+
+.tvshow-card {
+  background-color: #fffaf3;
+  border-radius: 16px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: left;
+  max-width: 240px;
+  width: 100%;
+}
+
+.tvshow-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+}
+
+.tvshow-image img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+
+.tvshow-info {
+  padding: 1rem;
+}
+
+.tvshow-info h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.1rem;
+  color: #1e293b;
+}
+
+.tvshow-info p {
+  font-size: 0.85rem;
+  color: #64748b;
+}

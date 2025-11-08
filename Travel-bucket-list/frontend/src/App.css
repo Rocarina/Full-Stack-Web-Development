@@ -1,0 +1,27 @@
+.app {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #FFE5B4 0%, #FFB6D9 50%, #FFF9E6 100%);
+  padding-bottom: 40px;
+}
+
+.app-header {
+  background: white;
+  box-shadow: var(--shadow);
+  margin-bottom: 30px;
+}
+
+.app-content {
+  padding: 20px 0;
+}
+
+.section-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.divider {
+  height: 40px;
+}

@@ -1,0 +1,103 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Open+Sans&display=swap');
+
+/* Common container and layout */
+.container {
+  padding: 2rem;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.88)),
+    url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1650&q=80');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  font-family: 'Open Sans', sans-serif;
+}
+
+/* Meal Detail Page */
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.image {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  object-fit: contain; /* ensures image is fully shown */
+}
+
+.meta {
+  font-size: 0.95rem;
+  color: #666;
+}
+
+.sectionTitle {
+  margin-top: 2rem;
+  font-size: 1.3rem;
+  color: #444;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 0.3rem;
+}
+
+.ingredients {
+  margin-left: 1.5rem;
+  list-style-type: disc;
+}
+
+.video {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+/* Meal Listing Page */
+.heading {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #6a4e42;
+  font-family: 'Playfair Display', serif;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.card {
+  background-color: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 220px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  text-align: center;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.card .image {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+
+.name {
+  font-size: 1rem;
+  padding: 0.75rem;
+  color: #444;
+  font-weight: 500;
+  font-family: 'Playfair Display', serif;
+}

@@ -1,0 +1,68 @@
+/* Home.css */
+
+.home {
+  min-height: 100vh;
+  background-image: url('https://images.unsplash.com/photo-1542838688-2b6a1f5d3d8b');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  font-family: 'Poppins', sans-serif;
+}
+
+.home-overlay {
+  background-color: rgba(255, 255, 255, 0.9); /* light transparent overlay */
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.home-card {
+  background-color: #ffffff;
+  padding: 50px 40px;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 600px;
+  width: 100%;
+  transition: transform 0.3s ease;
+}
+
+.home-card:hover {
+  transform: scale(1.02);
+}
+
+.home-card h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.home-card h1 span {
+  color: #ff5722;
+  font-weight: bold;
+}
+
+.home-card p {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.shop-btn {
+  background-color: #ff5722;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.shop-btn:hover {
+  background-color: #e64a19;
+}
